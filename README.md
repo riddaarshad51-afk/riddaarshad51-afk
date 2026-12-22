@@ -8,18 +8,20 @@
 
 ---
 
-I've spent **9+ years** building web and mobile products end to end, from the database and APIs to the UI in production. Right now I'm a **Senior Full Stack Engineer at Ahoy Solutions**, where I work on **UX PILOT**, an AI-powered UI/UX generation platform. Before that I spent 3+ years at **Soum**, a Saudi marketplace with **1M+ downloads**.
+I've spent **9+ years** building web and mobile products end to end, from the database and APIs to the UI in production. Right now I'm a **Senior Full Stack Engineer at CyberWissen**, where I build **Vixa**, a cybersecurity platform — the analyst-facing product, the high-volume event pipelines behind it, and its AI-assisted (LLM) security workflows. Along the way I've shipped products across travel, fintech, e-commerce and AI — including **Soum**, a Saudi marketplace with **1M+ downloads**.
 
 - 💻 Full stack work with **React, Next.js, TypeScript and Node.js**, plus React Native for mobile
 - ☁️ **AWS architecture** end to end: serverless (Lambda, SQS, DynamoDB), ECS Fargate microservices and Terraform IaC — including a monolith → microservices migration on a live travel platform
 - 💳 Fintech experience at **Abhi**: digital payments, transaction processing and account management
-- 🤖 Recently building **AI features**: LLM APIs, structured outputs and AI-driven UI generation
+- 🛡️ Currently in **cybersecurity**: event ingestion and correlation pipelines, analyst dashboards, and **LLM-assisted alert triage** (Claude) with schema-validated outputs and human escalation
+- 🤖 Building **AI features** the production way: LLM APIs, structured outputs, retries and model fallback
 - 🌍 Open to **senior remote roles**
 
 ### 🚀 Products I've worked on
 
 | Product | What it is | Links |
 |---|---|---|
+| **Vixa** | Cybersecurity platform: monitoring, correlation & AI-assisted triage | [Case study](https://github.com/riddaarshad51-afk/vixa-case-study) |
 | **Soum** | Saudi marketplace & live auctions · 1M+ downloads | [Web](https://soum.sa/en) · [iOS](https://apps.apple.com/us/app/soum/id1580930409) · [Android](https://play.google.com/store/apps/details?id=com.soum.sa) · [Case study](https://github.com/riddaarshad51-afk/soum-case-study) |
 | **Al Rais** | Travel booking: flights, hotels & car rentals on AWS | [Case study](https://github.com/riddaarshad51-afk/al-rais-travel-case-study) · [Architecture](https://github.com/riddaarshad51-afk/al-rais-platform-architecture) |
 | **UX PILOT** | AI-powered UI/UX generation platform | [Case study](https://github.com/riddaarshad51-afk/ux-pilot-case-study) |
