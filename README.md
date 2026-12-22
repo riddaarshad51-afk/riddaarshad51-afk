@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rida Arshad 👋</h1>
+<h1 align="center">Hi, I'm Rida Ali 👋</h1>
 <h3 align="center">Senior Full Stack Engineer · React, Next.js, TypeScript & Node.js</h3>
 
 <p align="center">
